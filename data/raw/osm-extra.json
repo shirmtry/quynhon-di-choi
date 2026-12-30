@@ -1,0 +1,203 @@
+{
+  "fetchedAt": "2026-12-30T04:44:02.710Z",
+  "source": "https://nominatim.openstreetmap.org/",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "elements": [
+    {
+      "type": "way",
+      "id": 186491956,
+      "lat": 13.7644024,
+      "lon": 109.2993139,
+      "tags": {
+        "name": "Hòn Khô"
+      },
+      "geocoder": "Nominatim",
+      "displayName": "Hòn Khô, Phường Quy Nhơn Đông, Nhơn Hải, Tỉnh Gia Lai, Việt Nam"
+    },
+    {
+      "type": "relation",
+      "id": 22785082,
+      "lat": 13.6200562,
+      "lon": 109.3463072,
+      "tags": {
+        "name": "Cù Lao Xanh"
+      },
+      "geocoder": "Nominatim",
+      "displayName": "Cù Lao Xanh, Xã Nhơn Châu, Tỉnh Gia Lai, Việt Nam"
+    },
+    {
+      "type": "node",
+      "id": 4725423972,
+      "lat": 13.6860427,
+      "lon": 109.2309243,
+      "tags": {
+        "name": "Cá Gỗ - Làng Chài Bãi Xếp"
+      },
+      "geocoder": "Nominatim",
+      "displayName": "Cá Gỗ - Làng Chài Bãi Xếp, Quốc lộ 1D, Khu phố 16, Phường Quy Nhơn Nam, Quy Nhơn, Xã Xuân Lộc, Tỉnh Gia Lai, Việt Nam"
+    },
+    {
+      "type": "way",
+      "id": 292021136,
+      "lat": 13.8140439,
+      "lon": 109.2411581,
+      "tags": {
+        "name": "Cầu Thị Nại"
+      },
+      "geocoder": "Nominatim",
+      "displayName": "Cầu Thị Nại, Phường Quy Nhơn Đông, Quy Nhơn, Tỉnh Gia Lai, 55114, Việt Nam"
+    },
+    {
+      "type": "node",
+      "id": 11571502814,
+      "lat": 13.7440345,
+      "lon": 109.2135228,
+      "tags": {
+        "name": "Mộ Hàn Mặc Tử"
+      },
+      "geocoder": "Nominatim",
+      "displayName": "Mộ Hàn Mặc Tử, Hàn Mặc Tử, Khu phố 15, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam"
+    }
+  ],
+  "responses": [
+    {
+      "name": "Hòn Khô",
+      "data": [
+        {
+          "place_id": 258014096,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 186491956,
+          "lat": "13.7644024",
+          "lon": "109.2993139",
+          "category": "place",
+          "type": "islet",
+          "place_rank": 20,
+          "importance": 0.13336203326466772,
+          "addresstype": "islet",
+          "name": "Hòn Khô",
+          "display_name": "Hòn Khô, Phường Quy Nhơn Đông, Nhơn Hải, Tỉnh Gia Lai, Việt Nam",
+          "boundingbox": [
+            "13.7612909",
+            "13.7675589",
+            "109.2959206",
+            "109.3009074"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cù Lao Xanh",
+      "data": [
+        {
+          "place_id": 435045482,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "relation",
+          "osm_id": 22785082,
+          "lat": "13.6200562",
+          "lon": "109.3463072",
+          "category": "place",
+          "type": "island",
+          "place_rank": 17,
+          "importance": 0.17338437705043105,
+          "addresstype": "island",
+          "name": "Cù Lao Xanh",
+          "display_name": "Cù Lao Xanh, Xã Nhơn Châu, Tỉnh Gia Lai, Việt Nam",
+          "boundingbox": [
+            "13.6051825",
+            "13.6350445",
+            "109.3376595",
+            "109.3633068"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trung tâm Khám phá Khoa học",
+      "data": []
+    },
+    {
+      "name": "Bãi Xếp",
+      "data": [
+        {
+          "place_id": 258001327,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 4725423972,
+          "lat": "13.6860427",
+          "lon": "109.2309243",
+          "category": "amenity",
+          "type": "restaurant",
+          "place_rank": 30,
+          "importance": 0.00003500190737769158,
+          "addresstype": "amenity",
+          "name": "Cá Gỗ - Làng Chài Bãi Xếp",
+          "display_name": "Cá Gỗ - Làng Chài Bãi Xếp, Quốc lộ 1D, Khu phố 16, Phường Quy Nhơn Nam, Quy Nhơn, Xã Xuân Lộc, Tỉnh Gia Lai, Việt Nam",
+          "boundingbox": [
+            "13.6859927",
+            "13.6860927",
+            "109.2308743",
+            "109.2309743"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cầu Thị Nại",
+      "data": [
+        {
+          "place_id": 257888975,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "way",
+          "osm_id": 292021136,
+          "lat": "13.8140439",
+          "lon": "109.2411581",
+          "category": "highway",
+          "type": "primary",
+          "place_rank": 26,
+          "importance": 0.17283327415591612,
+          "addresstype": "primary",
+          "name": "Cầu Thị Nại",
+          "display_name": "Cầu Thị Nại, Phường Quy Nhơn Đông, Quy Nhơn, Tỉnh Gia Lai, 55114, Việt Nam",
+          "boundingbox": [
+            "13.8116535",
+            "13.8163752",
+            "109.2284225",
+            "109.2539048"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Đồi cát Phương Mai",
+      "data": []
+    },
+    {
+      "name": "Mộ Hàn Mặc Tử",
+      "data": [
+        {
+          "place_id": 255166561,
+          "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "osm_type": "node",
+          "osm_id": 11571502814,
+          "lat": "13.7440345",
+          "lon": "109.2135228",
+          "category": "amenity",
+          "type": "grave_yard",
+          "place_rank": 30,
+          "importance": 0.00005104371709768853,
+          "addresstype": "amenity",
+          "name": "Mộ Hàn Mặc Tử",
+          "display_name": "Mộ Hàn Mặc Tử, Hàn Mặc Tử, Khu phố 15, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+          "boundingbox": [
+            "13.7439845",
+            "13.7440845",
+            "109.2134728",
+            "109.2135728"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "osm": "node/667953368",
+    "name": "Ngã Ba Phú Tài",
+    "reason": "Ngã ba giao thông được gắn nhầm là điểm du lịch"
+  },
+  {
+    "osm": "node/1636139793",
+    "name": "Trại Phong Quy Hòa",
+    "reason": "Trùng điểm làng Quy Hòa, giữ một điểm đại diện"
+  },
+  {
+    "osm": "node/4464533796",
+    "name": "FLC Quy Nhon Beach & Golf Resort",
+    "reason": "Khu nghỉ dưỡng được gắn là tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/4464534290",
+    "name": "Trung Luong Beach",
+    "reason": "Nhãn bãi biển được gắn nhầm là tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/4472649089",
+    "name": "Đầm Ô Loan",
+    "reason": "Tên Đầm Ô Loan không khớp vị trí địa lý trong vùng quét"
+  },
+  {
+    "osm": "node/5116739422",
+    "name": "Du Lịch Biển Đảo KHÁNH AN",
+    "reason": "Nhãn quảng cáo dịch vụ, không phải tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/5116739423",
+    "name": "Du Lịch Khánh An - Nhà Hàng Mộc Xanh",
+    "reason": "Nhãn quảng cáo dịch vụ, không phải tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/5116744021",
+    "name": "Tour Biển, Đảo - Kỳ Co , lặn ngắm san hô \" Du Lịch Khánh An \"",
+    "reason": "Nhãn quảng cáo dịch vụ, không phải tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/5202436724",
+    "name": "Hòn Cỏ (Việt Nam)",
+    "reason": "Tên đảo được gắn nhầm là tác phẩm nghệ thuật"
+  },
+  {
+    "osm": "node/5336414623",
+    "name": "Nghĩa trang Liệt sĩ Thị trấn Diêu Trì",
+    "reason": "Nghĩa trang, ngoài phạm vi danh bạ ăn chơi"
+  },
+  {
+    "osm": "node/5475266321",
+    "name": "Quoy Nhon Sports Bar",
+    "reason": "Trùng Quy Nhon Sports Bar gần đó"
+  },
+  {
+    "osm": "node/6009127188",
+    "name": "Món Quê",
+    "reason": "Trùng quán Món Quê ở gần, giữ bản ghi có tên đầy đủ"
+  },
+  {
+    "osm": "node/6445883794",
+    "name": "Hóa Don Bán Hàng",
+    "reason": "Tên nhãn không đủ tin cậy để đưa vào danh bạ"
+  },
+  {
+    "osm": "node/6656437585",
+    "name": "Surf Bar",
+    "reason": "Trùng bản ghi gần surf-bar"
+  },
+  {
+    "osm": "node/10056634607",
+    "name": "Bể Bơi Ngoài Trời FLC Sea Tower - Home ở đây!",
+    "reason": "Điểm có quyền truy cập riêng tư"
+  },
+  {
+    "osm": "node/11385662685",
+    "name": "Bánh Xèo",
+    "reason": "Trùng bản ghi gần osm-node-11385661978"
+  },
+  {
+    "osm": "node/11387521567",
+    "name": "Cemetery for Medical Celebrities",
+    "reason": "Nghĩa trang, ngoài phạm vi danh bạ ăn chơi"
+  },
+  {
+    "osm": "node/14500699369",
+    "name": "Tháp Bánh Ít",
+    "reason": "Trùng khu di tích Tháp Bánh Ít, giữ đa giác khu di tích"
+  },
+  {
+    "osm": "way/1479927266",
+    "name": "Cơm Chay Hiển Nam",
+    "reason": "Trùng bản ghi gần osm-node-13575063122"
+  },
+  {
+    "osm": "way/1479927272",
+    "name": "Trà Tháng 4",
+    "reason": "Trùng bản ghi gần osm-node-13575063124"
+  },
+  {
+    "osm": "way/1572277066",
+    "name": "Khuông Viên Đang Xây Dựng",
+    "reason": "Khuôn viên đang xây dựng"
+  }
+]

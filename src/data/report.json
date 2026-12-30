@@ -1,0 +1,28 @@
+{
+  "fetchedAt": "2026-12-30T04:24:57.258Z",
+  "builtAt": "2026-12-30T04:47:22.399Z",
+  "bbox": [
+    13.57,
+    109.08,
+    13.96,
+    109.41
+  ],
+  "rawCount": 300,
+  "excludedCount": 21,
+  "supplementalCount": 7,
+  "publishedCount": 286,
+  "curatedCount": 24,
+  "photosCount": 16,
+  "categories": {
+    "bien-dao": 19,
+    "van-hoa": 23,
+    "vui-choi": 18,
+    "an-uong": 143,
+    "ca-phe": 67,
+    "dem": 16
+  },
+  "coverage": "Vùng tọa độ 13.57–13.96°B, 109.08–109.41°Đ; gồm Quy Nhơn, một phần vùng lân cận, Nhơn Lý, Nhơn Hải và Cù Lao Xanh. Không phải ranh giới hành chính.",
+  "completeness": "Quét toàn bộ bản ghi có tên theo các nhóm amenity, tourism, leisure, natural và historic đã công bố trong truy vấn. Không phải mọi cơ sở ngoài đời đều đã được lập bản đồ. Chưa xác minh tại chỗ; giá và tình trạng hoạt động cần kiểm tra trực tiếp.",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+  "licenseUrl": "https://www.openstreetmap.org/copyright"
+}
